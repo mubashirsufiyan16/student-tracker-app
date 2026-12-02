@@ -1,0 +1,19 @@
+[data-theme="light"] {
+  --bg-color: #ffffff;
+  --text-color: #111111;
+  --card-color: #f1f1f1;
+  --border-color: #d1d5db;
+  --field-color: #ffffff;
+  --nav-color: #e7eef7;
+  --nav-text-color: #253449;
+}
+
+[data-theme="dark"] {
+  --bg-color: #111111;
+  --text-color: #ffffff;
+  --card-color: #222222;
+  --border-color: #40516a;
+  --field-color: #1b1b1b;
+  --nav-color: #253449;
+  --nav-text-color: #ffffff;
+}
