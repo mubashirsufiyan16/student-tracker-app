@@ -1,4 +1,4 @@
-import { useTasks } from "../context/TaskContext";
+import useTasks from "../Custom/useTasks";
 import Card from "../components/Card";
 
 function Dashboard() {

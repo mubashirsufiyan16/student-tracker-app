@@ -1,7 +1,7 @@
-import {useEffect, createContext, useContext, useReducer } from "react";
+import {useEffect, createContext, useReducer } from "react";
 import { taskReducer } from "../reducers/taskReducer";
 
-const TaskContext = createContext();
+export const TaskContext = createContext();
 
 export function getInitialTasks() {
   const savedTasks = localStorage.getItem("tasks");
@@ -9,11 +9,7 @@ export function getInitialTasks() {
 }
 
 export function TaskProvider({ children }) {
-  const [tasks, dispatch] = useReducer(
-    taskReducer,
-    undefined,
-    getInitialTasks
-  );
+  const [tasks, dispatch] = useReducer(taskReducer,undefined,getInitialTasks);
     useEffect(() => {
   localStorage.setItem("tasks", JSON.stringify(tasks));
 }, [tasks]);
@@ -25,6 +21,3 @@ export function TaskProvider({ children }) {
   );
 }
 
-export function useTasks() {
-  return useContext(TaskContext);
-}

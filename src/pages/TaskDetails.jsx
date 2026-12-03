@@ -1,7 +1,7 @@
 import { useParams, Link } from "react-router-dom";
-import { useTasks } from "../context/TaskContext";
 import Card from "../components/Card";
 import "../App.css"
+import useTasks from "../Custom/useTasks";
 
 function TaskDetails() {
   const { taskId } = useParams();

@@ -1,8 +1,8 @@
-import { useTasks } from "../context/TaskContext";
 import withEmptyState from "../hoc/withEmptyState";
 import TaskList from "../components/TaskList";
 import { useSearchParams } from "react-router-dom";
 import "../App.css";
+import useTasks from "../Custom/useTasks";
 
 const TaskListWithEmptyState = withEmptyState(TaskList);
 

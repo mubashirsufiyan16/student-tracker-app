@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { useTasks } from "../context/TaskContext";
+import useTasks from "../Custom/useTasks";
 import { useNavigate } from "react-router-dom";
 
 function AddTask() {
